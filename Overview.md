@@ -18,7 +18,7 @@ With the Employee Manager API, I aimed to build an intuitive and scalable soluti
 
 ## 🎯 Key Functionalities
 
-### Employee Management
+### 👩‍💼 Employee Management
 *   Add, edit, and deactivate employees.
 *   Maintain unique employee attributes, such as:
     *   Employee number.
@@ -27,13 +27,13 @@ With the Employee Manager API, I aimed to build an intuitive and scalable soluti
 *   Ensure employees always have at least one active role and no more than three simultaneously.
 
 
-### Position Management
+### 👔 Position Management
 * Create, update, and deactivate job positions.
 * Maintain historical salary changes for positions.
 * Automatically handle salary detail cleanup when positions are deleted.
 
 
-### Payroll Management
+### 🪙 Payroll Management
 * Calculate payroll for employees or in batches.
 * Include components like:
     * Fixed minimum wage.
@@ -42,17 +42,17 @@ With the Employee Manager API, I aimed to build an intuitive and scalable soluti
 * Prevent duplicate payroll entries.
 * Export payroll data for reporting and backups.
 
-### Reporting and Analytics
+### 🗠 Reporting and Analytics
 * Generate reports with advanced filters and metrics:
     * Aggregated totals and averages per position.
     * Number of employees in each position.
     * Percentage contribution of each position to total payroll.
 
-### Backup and Data Management
+### 💾 Backup and Data Management
 * Create backups and restore data from files.
 * Clean old payroll data efficiently.
 
-### Testing with Seed Data
+### 🧪 Testing with Seed Data
 * Populate the database with realistic test data for easy testing and development.
 
 
