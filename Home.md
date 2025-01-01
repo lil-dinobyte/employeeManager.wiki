@@ -20,8 +20,7 @@ A deeper dive into the API's functionalities and features.
 * [Data Model](https://github.com/Shiel000/employeeManager/wiki/Data-Model) 
 Detailed explanation of the database structure, including the ER diagram.
 
-    [Endpoints](Endpoints)
-    Comprehensive list of available API endpoints and their usage.
+* [Position endpoints 💼](https://github.com/Shiel000/employeeManager/wiki/Positions-Endpoints)
 
     [Setup & Deployment](Setup-&-Deployment)
     Step-by-step guide to setting up the API locally or in a production environment.
