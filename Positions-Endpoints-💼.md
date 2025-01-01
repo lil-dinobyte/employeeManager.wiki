@@ -55,6 +55,7 @@ GET /api/positions/?start_date=2024-01-01&salary_min=15000&salary_max=30000&acti
 **Endpoint**: _GET_ `/api/positions/{position_id}`
 
 **Description**: Retrieves details of a specific position by its ID.
+
 ---
 ## 🟠 Edit Position Salary
 
