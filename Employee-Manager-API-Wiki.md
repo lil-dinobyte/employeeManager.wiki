@@ -4,9 +4,9 @@ Welcome to the Employee Manager API Wiki! This is the central hub for learning a
 
 The Employee Manager API is designed to streamline the management of:
 
-    Employee records.
-    Job positions and assignments.
-    Payroll processes and reporting.
+* Employee records.
+* Job positions and assignments.
+* Payroll processes and reporting.
 
 It provides a scalable and efficient backend for automating payroll calculations, tracking job assignments, and maintaining historical data.
 
