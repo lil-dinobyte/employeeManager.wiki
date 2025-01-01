@@ -22,7 +22,7 @@ Detailed explanation of the database structure, including the ER diagram.
 
 * [Position endpoints 💼](https://github.com/Shiel000/employeeManager/wiki/Positions-Endpoints)
 
-*[Employee endpoints 👤](https://github.com/Shiel000/employeeManager/wiki/Employees-Endpoints)
+* [Employee endpoints 👤](https://github.com/Shiel000/employeeManager/wiki/Employees-Endpoints)
 
     [Setup & Deployment](Setup-&-Deployment)
     Step-by-step guide to setting up the API locally or in a production environment.
