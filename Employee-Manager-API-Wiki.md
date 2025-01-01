@@ -14,19 +14,19 @@ It provides a scalable and efficient backend for automating payroll calculations
 
 Explore the following sections for detailed information about the API:
 
-    [Overview](https://github.com/%3Cyour-username%3E/%3Cyour-repo%3E/wiki/Overview)
+    [Overview](https://github.com/Shiel000/employeeManager/wiki/Overview)
     A deeper dive into the API's functionalities and features.
 
-    [Data Model](https://github.com/%3Cyour-username%3E/%3Cyour-repo%3E/wiki/Data-Model)
+    [Data Model](Data-Model)
     Detailed explanation of the database structure, including the ER diagram.
 
-    [Endpoints](https://github.com/%3Cyour-username%3E/%3Cyour-repo%3E/wiki/Endpoints)
+    [Endpoints](Endpoints)
     Comprehensive list of available API endpoints and their usage.
 
-    [Setup & Deployment](https://github.com/%3Cyour-username%3E/%3Cyour-repo%3E/wiki/Setup-&-Deployment)
+    [Setup & Deployment](Setup-&-Deployment)
     Step-by-step guide to setting up the API locally or in a production environment.
 
-    [Examples](https://github.com/%3Cyour-username%3E/%3Cyour-repo%3E/wiki/Examples)
+    [Examples](/Examples)
     Practical use cases for consuming the API.
 
 🌟 Highlights
