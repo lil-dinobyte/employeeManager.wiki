@@ -14,8 +14,8 @@ It provides a scalable and efficient backend for automating payroll calculations
 
 Explore the following sections for detailed information about the API:
 
-    [Overview](https://github.com/Shiel000/employeeManager/wiki/Overview)
-    A deeper dive into the API's functionalities and features.
+[Overview](https://github.com/Shiel000/employeeManager/wiki/Overview)
+A deeper dive into the API's functionalities and features.
 
     [Data Model](Data-Model)
     Detailed explanation of the database structure, including the ER diagram.
