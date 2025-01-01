@@ -30,7 +30,6 @@ A deeper dive into the API's functionalities and features.
     Practical use cases for consuming the API.
 
 🌟 Highlights
-
-    Simplifies employee and payroll management.
-    Ensures data consistency with well-defined relationships.
-    Scalable and extensible design, suitable for growing businesses.
+* Simplifies employee and payroll management.
+* Ensures data consistency with well-defined relationships.
+* Scalable and extensible design, suitable for growing businesses.
