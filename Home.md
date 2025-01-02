@@ -28,6 +28,8 @@ Detailed explanation of the database structure, including the ER diagram.
 
 * [Setup & Deployment ⚙️](https://github.com/Shiel000/employeeManager/wiki/_new)
 
+* [Health and Version Endpoints 🩺📋](https://github.com/Shiel000/employeeManager/wiki/Health-and-Version-Endpoints)
+
 ## 🌟 Highlights
 * Simplifies employee and payroll management.
 * Ensures data consistency with well-defined relationships.
