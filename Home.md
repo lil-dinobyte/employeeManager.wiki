@@ -24,6 +24,8 @@ Detailed explanation of the database structure, including the ER diagram.
 
 * [Employee endpoints 👤](https://github.com/Shiel000/employeeManager/wiki/Employees-Endpoints)
 
+* [Payroll endpoits 🪙](https://github.com/Shiel000/employeeManager/wiki/Payrolls-Endpoints)
+
     [Setup & Deployment](Setup-&-Deployment)
     Step-by-step guide to setting up the API locally or in a production environment.
 
